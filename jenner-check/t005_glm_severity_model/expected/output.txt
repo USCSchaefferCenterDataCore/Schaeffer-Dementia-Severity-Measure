@@ -1,0 +1,82 @@
+       The GLM Procedure       
+    Class Level Information    
+
+Class          Levels  Values  
+-----------  --------  --------
+GENDER              2  1 2     
+racethn             4  1 2 3 4 
+EDYRS_new           3  1 2 3   
+ADL_cat             3  0 1 2   
+IADL_cat            3  0 1 2   
+CIDI_CESD           2  0 1     
+proxy_adams         2  0 1     
+cogstate            3  1 2 3   
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+                            The GLM Procedure                             
+                     Dependent Variable: adcdrstg_n3                      
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  13        28.30159      2.17705      6.88    0.0003
+Error                  16         5.06507      0.31657                    
+Corrected Total        29        33.36667                                 
+
+R-Square  Coeff Var  Root MSE  ADCDRSTG_n3 Mean
+--------  ---------  --------  ----------------
+0.848200   45.61970  0.562643          1.233333
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+AAGE              1   22.89159     22.89159     72.31    <.0001
+age_sqrd          1    2.54825      2.54825      8.05    0.0119
+GENDER            1    0.26957      0.26957      0.85    0.3698
+EDYRS_new         2    0.38103      0.19052      0.60    0.5598
+racethn           3    2.05735      0.68578      2.17    0.1319
+cogstate          1    0.08107      0.08107      0.26    0.6197
+ADL_cat           1    0.05002      0.05002      0.16    0.6962
+IADL_cat          2    0.01871      0.00936      0.03    0.9709
+CIDI_CESD         1    0.00398      0.00398      0.01    0.9121
+
+                                    Parameter Estimates                                    
+
+Parameter     Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+-----------  ---------  --------------  --------  --------  ---------------------  --------
+Intercept    -60.70217        49.62186     -1.22    0.2389             -165.89582  44.49148
+AAGE           1.53048         1.25733      1.22    0.2412               -1.13494   4.19591
+age_sqrd      -0.00954         0.00792     -1.21    0.2456               -0.02633   0.00724
+GENDER 2       0.40322         0.38879      1.04    0.3151               -0.42099   1.22743
+EDYRS_new 2    0.07400         0.53445      0.14    0.8916               -1.05898   1.20698
+EDYRS_new 3   -0.01779         0.35105     -0.05    0.9602               -0.76198   0.72640
+racethn 2      0.96771         2.89925      0.33    0.7429               -5.17842   7.11384
+racethn 3      2.70855         3.00045      0.90    0.3801               -3.65212   9.06923
+racethn 4      0.58034         0.49391      1.17    0.2572               -0.46670   1.62737
+cogstate 2    -0.08609         1.69230     -0.05    0.9601               -3.67361   3.50142
+ADL_cat 1      0.33982         0.90136      0.38    0.7111               -1.57097   2.25061
+IADL_cat 1     0.19311         1.00689      0.19    0.8503               -1.94140   2.32761
+IADL_cat 2     0.22731         1.00325      0.23    0.8236               -1.89949   2.35411
+CIDI_CESD 1   -0.07351         0.65532     -0.11    0.9121               -1.46272   1.31569
+
+
+               The PLM Procedure
+
+  Restored Item Store: OLS_adams
+
+                                                  The MEANS Procedure
+
+ Variable         N   N Miss        Mean     Std Dev     Minimum     Maximum
+ ---------------------------------------------------------------------------
+ PREDICTED        5        0        0.21        0.38       -0.33        0.65
+ ---------------------------------------------------------------------------
+
+
+  HHIDPN      Predicted  pred_rounded
+--------  -------------  ------------
+83001010   0.0210099967             0
+83002020    0.647303157             1
+83003030  -0.3297072001             0
+83004040   0.4397619259             0
+83005050    0.295382174             0
+

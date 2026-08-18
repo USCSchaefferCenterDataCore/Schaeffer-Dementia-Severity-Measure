@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_glm_severity_model",
+  "source_file": "4_Models.sas",
+  "source_blob_sha": "ac789a67e94ab18cbf9fb0d242abe9afccd88f3b",
+  "source_commit": "3df27c6b4fe39b5a1d8ef5501437f32fb16e5d91",
+  "notes": "Primary OLS severity model: same CLASS list and MODEL statement predicting the 3-category CDR severity variable (ADCDRSTG_n3), then PROC PLM restore/score to generate predicted severity -- unmodified from source (first of five model variants in 4_Models.sas; OLS chosen as the representative bundle). Mocked n.HRS_ADAMSA_final_version (30 synthetic respondents) and n.HRS6_70yr_NoFmt (5 synthetic respondents) with the exact covariate set the MODEL statement reads. PROC GLM warns of empty CLASS cells (expected with a small design, not a Jenner issue). Own proc print trimmed to drop Lower/Upper -- PROC PLM SCORE's lcl=/ucl= confidence-limit columns are silently not emitted by Jenner today (noted for internal follow-up, not part of this PR); Predicted is emitted and used as the source script does. Ran clean, first-try pass (status=ok) after that adjustment."
+}

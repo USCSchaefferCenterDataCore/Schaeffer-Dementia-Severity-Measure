@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cidi_depression",
+  "source_file": "2c_Final_Cleaning_ADAMS.sas",
+  "source_blob_sha": "5464f0d81f56d6e783846fc8094cc0c475ab7d1b",
+  "source_commit": "3df27c6b4fe39b5a1d8ef5501437f32fb16e5d91",
+  "notes": "CIDI-SF depression screening score: stem-question gating, 21-item symps array, ciditot/cidi3pl/cidi5pl cut points, NPI-based any_depression flag -- unmodified from source. Mocked n.HRS_ADAMSA_all_fill (restricted CMS/HRS/ADAMS merge) with 10 synthetic respondents carrying the ABC1-ABC24 CIDI items and ABNPD16/17 NPI items the script reads; ran clean, first-try pass."
+}

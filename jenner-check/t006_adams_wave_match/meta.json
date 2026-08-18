@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_adams_wave_match",
+  "source_file": "2b_ADAMS_Waves.sas",
+  "source_blob_sha": "529eb4ceacbebd013cce9a661d3c0ef88fc8122a",
+  "source_commit": "3df27c6b4fe39b5a1d8ef5501437f32fb16e5d91",
+  "notes": "ADAMS-to-HRS wave-date matching: build ADAMS interview date via mdy(), compare distance to HRS wave-5/wave-6 interview-end dates, assign closer wave with the source's missing-value fallback rules -- unmodified from source. Mocked HRS.rndHRS_p and adams.adamsa (restricted HRS/ADAMS extracts) with 10 synthetic respondents carrying interview dates/year-month; ran clean, first-try pass."
+}

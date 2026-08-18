@@ -1,0 +1,35 @@
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+ciditot_cat    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      2     20.00            2        20.00
+1                      7     70.00            9        90.00
+2                      1     10.00           10       100.00
+
+                                            Cumulative    Cumulative
+any_depression    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+0                         3     30.00            3        30.00
+1                         7     70.00           10       100.00
+
+                                     Cumulative    Cumulative
+cidi5pl    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+.                  1     10.00            1        10.00
+0                  7     70.00            8        80.00
+1                  2     20.00           10       100.00
+
+  HHIDPN  ciditot  cidi5pl  ciditot_cat  NPI  NPI_bin  any_depression
+--------  -------  -------  -----------  ---  -------  --------------
+81001010        4        0            1    1        0               1
+81002020        0        0            1    4        1               1
+81003030        0        0            0    0        0               0
+81004040        .        .            2    1        0               0
+81005050        7        1            1   12        1               1
+81006060        0        0            1    0        0               1
+81007070        2        0            1    1        0               1
+81008080        3        0            0    .        .               0
+81009090        0        0            1    1        0               1
+81010100        5        1            1    2        0               1
+

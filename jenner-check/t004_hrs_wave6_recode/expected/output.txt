@@ -1,0 +1,45 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: n_HRS6_70yr_NoFmt
+Observations:  9
+Variables:     17
+
+Variables (in creation order):
+
+  #  Variable      Type    Len  Format  Label
+---  ------------  ----  -----  ------  -----
+  1  HHIDPN        Char      8          
+  2  wave_numeric   Num      8          
+  3  AAGE           Num      8          
+  4  RARACEM        Num      8          
+  5  RAHISPAN       Num      8          
+  6  RAEDUC         Num      8          
+  7  ADLA           Num      8          
+  8  IADLZA         Num      8          
+  9  CESD           Num      8          
+ 10  cogstate       Num      8          
+ 11  proxy_adams    Num      8          
+ 12  age_sqrd       Num      8          
+ 13  racethn        Num      8          
+ 14  edyrs_new      Num      8          
+ 15  ADL_cat        Num      8          
+ 16  IADL_cat       Num      8          
+ 17  CIDI_CESD      Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  HHIDPN  AAGE  age_sqrd  racethn  edyrs_new  ADL_cat  IADL_cat  CIDI_CESD
+--------  ----  --------  -------  ---------  -------  --------  ---------
+90001010    72      5184        1          1        0         0          0
+90003030    81      6561        1          3        2         1          1
+90004040    75      5625        4          2        0         1          0
+90005050    90      8100        3          2        2         2          1
+90007070    77      5929        1          3        0         0          0
+90008080    73      5329        1          2        1         1          1
+90009090    84      7056        3          2        2         2          1
+90010100    79      6241        1          2        0         0          0
+90011110    71      5041        4          1        1         1          1
+

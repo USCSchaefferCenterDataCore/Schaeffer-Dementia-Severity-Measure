@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hrs_wave6_recode",
+  "source_file": "3_HRS_Wave6.sas",
+  "source_blob_sha": "083b7efb396b15033621a6d47435a5e06d5a869f",
+  "source_commit": "3df27c6b4fe39b5a1d8ef5501437f32fb16e5d91",
+  "notes": "HRS-wave-6-to-ADAMS-naming recode: Race_Ethnicity/Education/ADLA_cat/IADLZA_cat/CESD_3 derivations, age>=70 restriction, final rename block (AGEY_E->AAGE etc.) -- unmodified from source. Mocked n.HRS_Final_with_Demog (restricted RAND-HRS project output) with 12 synthetic respondents; 9 survive the category-delete + age filters, matching the script's intended behavior; ran clean, first-try pass."
+}
