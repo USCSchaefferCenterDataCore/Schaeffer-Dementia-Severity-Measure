@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adams_recode",
+  "source_file": "2a_Cleaning_ADAMS.sas",
+  "source_blob_sha": "e49a345461467a0765cc4b158e338a55ec2104db",
+  "source_commit": "3df27c6b4fe39b5a1d8ef5501437f32fb16e5d91",
+  "notes": "ADAMS-wave-A cleaning: sentinel-value recodes (5/8/97/99 -> 0/missing) on the AGQ30 ADL/IADL items and the ANIMMCR1/ANDELCOR/ANSER7T/ANBWC201/ANBWC202 TICS items, then ADL_ADAMS/IADL_ADAMS/TICS_ADAMS sums, unmodified from source. Mocked adams.ADAMSA (restricted DUA data) with 12 synthetic respondents shaped to the columns the script reads; ran clean, first-try pass."
+}
